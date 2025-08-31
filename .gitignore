@@ -1,0 +1,20 @@
+Ignore the data directory, as datasets are often too large for GitHub
+data/
+
+Ignore the results directory, which contains generated files
+results/
+
+Ignore notebooks checkpoint files
+.ipynb_checkpoints/
+
+Ignore Python-specific files
+pycache/
+*.pyc
+
+Ignore environment files
+.env
+venv/
+
+Ignore OS-specific files
+.DS_Store
+Thumbs.db
